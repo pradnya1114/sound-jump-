@@ -147,7 +147,7 @@ const App: React.FC = () => {
       {/* PERSISTENT LOGO */}
       <div className="absolute top-6 left-6 z-[200]">
         <img 
-          src="/src/assets/images/logo.png" 
+         src="/logo.png"
           alt="Sonic Skies Logo" 
           className="h-12 md:h-28 w-auto drop-shadow-[0_0_15px_rgba(0,242,255,0.5)]"
         />
